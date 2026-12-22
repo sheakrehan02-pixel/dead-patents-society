@@ -23,6 +23,8 @@ After some leg operations, people are told to put only part of their weight on t
 
 `domes_needed(body_kg, 0.20, 450)` in `checks/paper_checks.py` gives the number. For 70 kg it's 32, in four stacks of eight.
 
+**Print the [template](insole_template.pdf)** at 100% and check that the ruler line measures 5 cm. It's for a 27 cm foot and 32 domes. For yours, run `python builds/insole_template.py --foot 25 --domes 28`.
+
 **Line the legs up.** The second patent says stacked discs only add up if their legs point the same way.
 
 ## Bet first
@@ -43,7 +45,13 @@ Fill this in and commit it **before** building. Don't change it afterwards.
 2. Press down slowly until you feel the click. A friend reads the scale. You don't look.
 3. Do 30 presses. Then do 30 more with a sock and shoe on.
 
-Save every reading in `insole.csv` as `test,press,stack,reading_kg,clicked`.
+Save every reading in [`insole.csv`](insole.csv), including presses that never clicked. Then let the computer judge, using the bet you wrote down first:
+
+```
+python checks/readings.py builds/insole.csv --test two --bet 12 16 --need 25
+```
+
+It won't give a verdict on fewer than 30 presses.
 
 ## What we expect to go wrong
 

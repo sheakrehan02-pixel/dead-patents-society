@@ -47,3 +47,38 @@ def test_very_stiff_spring_is_just_added_mass():
 
 def test_sag():
     assert spring_sag_cm(5) == pytest.approx(.99, abs=.01)
+
+
+# readings
+
+from readings import judge, likely_range, load  # noqa: E402
+
+
+def test_judge_counts_a_press_that_never_clicked():
+    rows = [(14.0, True)] * 26 + [(22.0, False)] * 4
+    r = judge(rows, 12, 16, 25)
+    assert (r["clicked"], r["in range"], r["verdict"]) == (26, 26, "It works, by your own rule")
+    assert judge(rows, 12, 16, 27)["verdict"] == "It doesn't work, by your own rule"
+
+
+def test_too_few_presses_gets_no_verdict():
+    assert judge([(14.0, True)] * 29, 12, 16, 1)["verdict"] == "Too few presses to say"
+
+
+def test_likely_range():
+    low, high = likely_range(27, 30)
+    assert low == pytest.approx(.744, abs=.002) and high == pytest.approx(.965, abs=.002)
+
+
+def test_a_blank_reading_is_not_skipped(tmp_path):
+    f = tmp_path / "r.csv"
+    f.write_text("test,press,stack,reading_kg,clicked\none,1,8,3.6,yes\none,2,8,,no\n")
+    with pytest.raises(ValueError, match="line 3"):
+        load(str(f))
+
+
+def test_load_picks_rows(tmp_path):
+    f = tmp_path / "r.csv"
+    f.write_text("test,press,stack,reading_kg,clicked\none,1,8,3.6,yes\none,2,4,1.8,yes\ntwo,1,8,14.2,no\n")
+    assert load(str(f), stack=8) == [(3.6, True), (14.2, False)]
+    assert load(str(f), test="two") == [(14.2, False)]
