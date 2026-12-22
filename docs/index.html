@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dead Patents Society</title>
+<meta name="description" content="Expired medical patents belong to everyone. We check the numbers, build them and publish what happens.">
+<style>
+@font-face{font-family:OS;src:url(fonts/old-standard-tt-latin-400-normal.woff2)}
+@font-face{font-family:OS;font-style:italic;src:url(fonts/old-standard-tt-latin-400-italic.woff2)}
+@font-face{font-family:OS;font-weight:700;src:url(fonts/old-standard-tt-latin-700-normal.woff2)}
+@font-face{font-family:Pencil;src:url(fonts/nanum-pen-script-latin-400-normal.woff2)}
+:root{--ink:#000;--pencil:#1c4fc4;--grey:#5d5d5d}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:20px/1.5 OS,"Times New Roman",serif}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--pencil)}
+main,header,footer{width:min(1120px,100% - 40px);margin:auto}
+header{padding:44px 0 72px}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:23px;flex-wrap:wrap;gap:4px 28px}
+h1{font-size:clamp(50px,10.4vw,132px);line-height:.88;letter-spacing:-.028em;margin:56px 0 40px;font-weight:700}
+.lede{display:grid;grid-template-columns:1.35fr 1fr;gap:24px 72px;align-items:start}
+.lede p{margin:0;font-size:25px;line-height:1.38}
+.pencil a:hover{color:#000}
+.pencil{font-family:Pencil,cursive;color:var(--pencil);font-size:28px;line-height:1.02;font-weight:400;font-style:normal}
+.lede .pencil{font-size:30px;transform:rotate(-1.4deg);padding-top:4px}
+article{border-top:1.5px solid #000;padding:14px 0 84px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:22px 60px}
+article>.top{grid-column:1/-1;font-size:19px;margin-bottom:8px}
+h2{font-size:42px;line-height:1.02;letter-spacing:-.012em;margin:6px 0 16px}
+article p{margin:0 0 14px}
+article:nth-of-type(even) .fig{order:2}
+.fig{position:relative;align-self:start}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:OS,serif;fill:#000}
+svg .n{font-size:17px}
+svg .f{font-size:26px;font-weight:700;font-style:italic}
+svg .p{font-family:Pencil,cursive;fill:var(--pencil);font-size:25px}
+.l{fill:none;stroke:#000;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#000;stroke-width:.8}
+.w{fill:#fff;stroke:#000;stroke-width:1.6;stroke-linejoin:round}
+.b{fill:none;stroke:var(--pencil);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ctl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;margin-top:12px;font-size:18px}
+input[type=range]{width:100%;height:32px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:1.5px;background:#000}
+input[type=range]::-moz-range-track{height:1.5px;background:#000}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:27px;margin-top:-13px;background:#fff;border:1.6px solid #000;border-radius:0}
+input[type=range]::-moz-range-thumb{width:12px;height:24px;background:#fff;border:1.6px solid #000;border-radius:0}
+button{font:700 19px OS,serif;background:#fff;border:1.6px solid #000;padding:8px 18px 9px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+button:hover{background:#000;color:#fff}
+:focus-visible{outline:3px solid var(--pencil);outline-offset:3px}
+.out{font-size:18px;margin-top:10px;min-height:3em}
+.found{margin:22px 0 0;padding:0}
+.src{font-size:16px;color:var(--grey);margin-top:18px!important}
+.rules{border-top:1.5px solid #000;padding:14px 0 90px;display:grid;grid-template-columns:1fr 1.5fr;gap:20px 60px}
+.rules h2{margin-top:10px}
+.rules p{margin:0 0 18px;max-width:62ch}
+footer{border-top:1.5px solid #000;padding:18px 0 60px;font-size:17px;color:var(--grey)}
+@media(max-width:820px){body{font-size:19px}.lede,article,.rules{grid-template-columns:minmax(0,1fr)}article:nth-of-type(even) .fig{order:0}header{padding-bottom:48px}h2{font-size:35px}.lede p{font-size:22px}article{padding-bottom:60px}svg .n{font-size:21px}svg .p{font-size:29px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><span>Medical inventions nobody owns any more</span><span>5 patents, checked on paper</span></div>
+  <h1>Dead Patents Society</h1>
+  <div class="lede">
+    <p>When the owner stops paying the fee, a patent dies and the invention belongs to everyone. Most just sit there. We dig up the medical ones, check whether the numbers add up, then build them and publish what happens.</p>
+    <p class="pencil">The patent office reads about inventions. It doesn’t test them. One law professor <a href="https://scholarship.law.bu.edu/faculty_scholarship/3965">studied 500 patents</a> and concluded that most inventions in patents likely don’t work.</p>
+  </div>
+</header>
+<main>
+
+<article id="insole">
+  <div class="top"><span>US 6,405,606 and 7,493,810</span><span>Died June 18, 2014 and February 24, 2021</span></div>
+  <div class="fig"><svg id="f1" viewBox="0 0 560 380" role="img" aria-label="Cross-section of a shoe insole with stacks of curved metal discs that snap flat under load"></svg>
+    <div class="ctl"><label for="kg">Your weight</label><input id="kg" type="range" min="40" max="120" value="70"></div>
+    <div style="margin-top:12px"><button id="step">Hold to step on it</button></div>
+    <div class="out" id="o1" aria-live="polite"></div>
+  </div>
+  <div>
+    <h2>The insole that clicks</h2>
+    <p>After some leg operations you’re told to put only 20% of your weight on that foot. Try it: you can’t feel 20%. In one study of people aged 61 to 80 who had practiced on a bathroom scale, 53% of steps on flat ground were too heavy.</p>
+    <p>Two engineers at Rensselaer put a curved steel disc in the insole. Step too hard and it snaps, like the lid of a jam jar. It needs no battery. A small hospital trial in Italy finished testing the same trick in April 2025. The university let both patents go.</p>
+    <p class="pencil found">Neither patent says which disc to buy. Keyboard domes click at 450 grams and cost less than a dollar each. Stacks add up, so a 70 kg person needs 32 of them.</p>
+    <p class="src">Study: <a href="https://doi.org/10.1186/s13018-023-03807-4">Merkle 2023</a>, 24 healthy people. Trial: <a href="https://clinicaltrials.gov/study/NCT06989554">NCT06989554</a>, 34 patients, no results posted yet.</p>
+  </div>
+</article>
+
+<article id="bandage">
+  <div class="top"><span>US 5,779,659</span><span>Ran its full life, expired 2015</span></div>
+  <div class="fig"><svg id="f2" viewBox="0 0 560 330" role="img" aria-label="Elastic bandage printed with rectangles that become squares as it is stretched"></svg>
+    <div class="ctl"><label for="st">Stretch</label><input id="st" type="range" min="0" max="90" value="0"><label for="ci">Around the leg</label><input id="ci" type="range" min="18" max="50" value="22"></div>
+    <div class="out" id="o2" aria-live="polite"></div>
+  </div>
+  <div>
+    <h2>The bandage with a ruler printed on it</h2>
+    <p>Leg ulcers heal under pressure, but a nurse can’t see pressure. So the maker printed rectangles on the bandage. Pull until the small ones look square and you’re at one strength. Pull until the big ones do and you’re at the next.</p>
+    <p>The patent includes a table of pressures for different legs. Physics says pressure times the distance around the leg should come out the same in every row. It does, to within 7%.</p>
+    <p class="pencil found">But it says a pull of “1 N” makes 45 mmHg. For a bandage 10 cm wide, that only works on something 2 cm around. That’s a pencil! Read it as 1 N for each cm of width and it fits an ankle. Somebody lost a “per cm.”</p>
+    <p class="src">Worked out with Laplace’s law for a half-overlapped wrap. <a href="https://patents.google.com/patent/US5779659A/en">Read the patent</a>.</p>
+  </div>
+</article>
+
+<article id="tremor">
+  <div class="top"><span>US 6,458,089</span><span>Died October 1, 2006</span></div>
+  <div class="fig"><svg id="f3" viewBox="0 0 560 380" role="img" aria-label="A forearm with a small weight hanging on a spring, moving with a tremor"></svg>
+    <div class="ctl"><label for="hz">Tremor speed</label><input id="hz" type="range" min="35" max="70" value="46"></div>
+    <div class="out" id="o3" aria-live="polite"></div>
+  </div>
+  <div>
+    <h2>The weight that shakes so you don’t</h2>
+    <p>Some skyscrapers carry a huge weight that swings against the wind. This patent hangs a small one from a trembling arm. It promises to cut the tremor “by a number of tens of percent” and gives no measurements at all.</p>
+    <p>We gave it a fair chance: a weight one tenth as heavy as the moving part of the arm, tuned to five shakes a second.</p>
+    <p class="pencil found">It can help, by about a quarter at best here. But if the tremor speeds up by just 10%, the same weight makes it 14% worse. The patent never mentions that. Drag the slider past 5 and watch.</p>
+    <p class="src">A simple two-weight model with light damping. Real arms are messier. <a href="https://patents.google.com/patent/US6458089B1/en">Read the patent</a>.</p>
+  </div>
+</article>
+
+<article id="whistle">
+  <div class="top"><span>US 5,758,638</span><span>Died June 2, 2006</span></div>
+  <div class="fig"><svg id="f4" viewBox="0 0 560 330" role="img" aria-label="An asthma inhaler with a whistle in a side passage"></svg>
+    <div class="ctl"><label for="fl">Breathe in</label><input id="fl" type="range" min="0" max="70" value="0"></div>
+    <div class="out" id="o4" aria-live="polite"></div>
+  </div>
+  <div>
+    <h2>The inhaler that whistles</h2>
+    <p>With a spray inhaler you have to press at the right moment, while breathing in slowly. This one whistles when you’re breathing in properly, so you know to press.</p>
+    <p>The whistle starts somewhere between 5 and 11 liters a minute. Advice for spray inhalers used with a spacer is closer to 30.</p>
+    <p class="pencil found">So it says “now!” at a quarter of the speed you want, and it says nothing when you breathe far too fast. A whistle that stops when you’re wrong would be worth more than one that starts when you begin.</p>
+    <p class="src">About 30 L/min: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6442848">Sanders and Bruin 2013</a>, who also found that whistles on real spacers go off at very different speeds. <a href="https://patents.google.com/patent/US5758638A/en">Read the patent</a>.</p>
+  </div>
+</article>
+
+<article id="peakflow">
+  <div class="top"><span>US 4,768,520</span><span>Died September 6, 1992</span></div>
+  <div class="fig"><svg id="f5" viewBox="0 0 560 400" role="img" aria-label="A tube with a disc on an iron rod, held up by a magnet"></svg>
+    <div style="margin-top:12px"><button id="blow">Blow</button></div>
+  </div>
+  <div>
+    <h2>The lung meter with one moving part</h2>
+    <p>A peak flow meter tells people with asthma how fast they can blow out, which warns them before an attack. Many use a spring. This one uses a disc on an iron rod, with a magnet on the disc. Your breath throws it up the tube, and the magnet holds it there so you can read it.</p>
+    <p>The patent says springs wear out and lose accuracy, and that this is more accurate.</p>
+    <p class="pencil found">How accurate? It doesn’t have one single measurement in it. We’d be the first to find out. Build this one next.</p>
+    <p class="src"><a href="https://patents.google.com/patent/US4768520A/en">Read the patent</a>.</p>
+  </div>
+</article>
+
+<section class="rules">
+  <h2>Start a chapter</h2>
+  <div>
+    <p>Two people and a kitchen scale are enough. Pick a dead patent, and check the numbers on paper first. Decide what counts as “it works” <em>before</em> you build it, and write that down. Then test it 30 times and publish the result either way.</p>
+    <p>A patent that turns out not to work is as good a result as one that does. Either way, now somebody knows.</p>
+    <p>Two rules never bend. Nothing we build goes on a patient or near real medicine. And every number on this site has to say where it came from.</p>
+    <p><a href="https://github.com/sheakrehan02-pixel/dead-patents-society">Everything is on GitHub</a>, including the first build plan, the insole. None of these has been built yet.</p>
+  </div>
+</section>
+</main>
+<footer>Started by Rehan Sheak in Frisco, Texas. This is a student project, not medical or legal advice. A lapsed patent can sometimes be revived, and a newer one may cover the same idea, so check before you sell anything.</footer>
+<script src="figures.js"></script>
+</body>
+</html>
