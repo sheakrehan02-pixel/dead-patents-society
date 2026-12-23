@@ -1,12 +1,14 @@
 # Dead Patents Society
 
-When the owner stops paying the fee, a patent dies and anyone can usually build the invention. We pick medical ones, check whether their numbers add up, build them with cheap parts and publish what happens.
+When the owner stops paying the fee, a patent dies and anyone can usually build the invention. This project took five medical ones and checked, on paper, whether their numbers add up.
 
 The patent office reads about inventions. It doesn't test them. [Janet Freilich](https://scholarship.law.bu.edu/faculty_scholarship/3965), a law professor, graded the experiments in 500 patents and concluded that most inventions in patents likely don't work. She judged the quality of the experiments and didn't rebuild any.
 
 Other people have built from old patents. [Glia](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193087) made and tested a stethoscope based on an old design, and TV's *The Re-Inventors* built odd ones. I haven't found anyone who does it steadily for medical patents, says beforehand what counts as working, and publishes the failures too.
 
-**Where it stands: five patents checked on paper. None built yet.** Open `docs/index.html` to play with all five.
+**Where it stands: five patents checked on paper, and finished.** Nothing was built. Open `docs/index.html` to play with all five.
+
+**Why it stopped.** The plan was to build one. The insole has already been [tested on patients](https://doi.org/10.3390/app15105784). The bandage is [still on sale](https://www.molnlycke.com/en-au/products/wound-care/fixation--compression-therapy/setopress), printed rectangles and all. Building either one wouldn't tell anybody something new. The plans are still in `builds/` if you want them.
 
 | Patent | What it is | Died | What the paper check found |
 |---|---|---|---|
@@ -35,7 +37,7 @@ The checks use only the standard library.
 4. **Test** it at least 30 times. Keep every reading, including the bad ones.
 5. **Publish** the verdict: works, half works or doesn't.
 
-The first build is [the bandage](builds/bandage.md). There's also a plan for [the insole](builds/insole.md). To start your own group, read [CHAPTERS.md](CHAPTERS.md).
+There are plans for [the bandage](builds/bandage.md) and [the insole](builds/insole.md). If you want to pick one that nobody has tested, the lung meter is the best bet. Its patent says it's more accurate and gives no measurements.
 
 ## Two rules that never bend
 
