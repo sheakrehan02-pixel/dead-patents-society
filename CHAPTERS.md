@@ -23,6 +23,6 @@ Search [Google Patents](https://patents.google.com) for a body part plus a word 
 
 ## Send it in
 
-Open a pull request with one file in `builds/`, laid out like `insole.md`, plus your readings as a CSV. Someone from another chapter repeats your sums before it goes on the page.
+Open a pull request with one file in `builds/`, laid out like `bandage.md`, plus your readings as a CSV. Someone from another chapter repeats your sums before it goes on the page.
 
 Include the readings that make it look bad. Those are the useful ones.

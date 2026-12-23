@@ -1,7 +1,9 @@
-# Build 1: the insole that clicks
+# The insole that clicks
 
 **Patents:** US 6,405,606 (lapsed June 18, 2014) and US 7,493,810 (lapsed February 24, 2021), Rensselaer Polytechnic Institute.
 **Status:** not built. This is the plan.
+
+**Someone got there first.** In a [2025 trial](https://doi.org/10.3390/app15105784) in Italy, 34 patients were split into two groups, and one group wore a rubber insole with four steel snap buttons. 88% of them hit the target weight, against 24% of the others. US 10,847,051, granted in 2020, also covers dome springs in a shoe insert. So this build repeats a known result with cheaper parts. Don't expect a patent from it.
 
 ## The question
 
@@ -59,8 +61,6 @@ It won't give a verdict on fewer than 30 presses.
 - **You stop noticing.** A click on step 1 is obvious. On step 500, maybe not.
 - **One size doesn't fit.** Every body weight needs a different number of domes.
 - **Speed.** A fast step may not click at the same load as a slow press.
-
-If you find a cheap fix for one of these, that may be a new invention. Talk to someone about a patent before you post it here, because posting it starts a one-year clock in the US and can end your chances in other countries.
 
 ## Safety
 
